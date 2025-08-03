@@ -1,0 +1,151 @@
+.suriya{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    background-color: beige;
+    height: 40px;
+
+}
+.madhu{
+    margin-left: 300px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.sii{
+    display: flex;
+    align-items: center;
+    position: relative;
+   top: 10px;
+}
+.nandhu{
+    position: relative;
+    left: 20px;
+    font-size: 20px;
+}
+.nii{
+    display: flex;
+    align-items: center;
+    position: relative;
+    bottom: 10px;
+}
+.nan{
+    position: relative;
+    left: 20px;
+    font-size: 20px;
+  
+}
+.praba{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.aa{
+    display:flex;
+    justify-content: space-around;
+    position: relative;
+    top: 40px;
+}
+.bb{
+    padding: 30px;
+    position: relative;
+    bottom:30px;
+}
+.cc{
+    margin: 30px;
+    font-size: 25px;
+}
+.mac{
+    border-color:whitesmoke;
+    border-radius: 40px;
+    border-style: solid;
+    width: 350px;
+    height: 350px;
+}
+.maci{
+    font-size: 20px;
+    position: relative;
+    left:20px;
+    top: 20px;
+}
+.swetha{
+    position: relative;
+    left: 40px;
+    top:35px;
+    align-items: center;
+}
+.poo{
+     border-color:whitesmoke;
+    border-radius: 40px;
+    border-style: solid;
+    width: 350px;
+    height: 350px;
+    cursor: pointer;
+}
+.kani{
+    position: relative;
+    bottom: 30px;
+    left:60px;
+    top: 10px;
+}
+.no{
+    font-size: 20px;
+    color: rgb(138, 28, 28);
+    position: relative;
+    left: 10px;
+}
+.yes{
+    font-size: 20px;
+    position: relative;
+    left: 10px;
+}
+.noo{
+    font-size: 20px;
+    position: relative;
+    left:10px;
+}
+.yess{
+    font-size: 20px;
+    position: relative;
+    left: 10px;
+}
+.mee{
+     border-color:whitesmoke;
+    border-radius: 40px;
+    border-style: solid;
+    width: 350px;
+    height: 350px;
+}
+.ice{
+    font-size: 20px;
+    padding: 10px;
+}
+.ce{
+    font-size: 20px;
+    padding: 10px;
+}
+.e{font-size: 20px;
+padding: 10px;}
+.tea{
+    position: relative;
+    bottom: 30px;
+    left: 30px;
+}
+
+.devi{
+    display: flex;
+    padding: 40px;
+    margin: 30px;
+
+
+}
+.poo{
+    transition: flex 0.5s ease;
+}
+
+.devi:hover.poo{
+    flex: 0.8;
+}
+.devi.poo:hover{
+    flex: 5;
+}
